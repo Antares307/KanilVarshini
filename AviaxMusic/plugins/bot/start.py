@@ -174,6 +174,7 @@ else:
             ),
         )
 
+
     if await is_on_off(2):
         return await app.send_message(
             chat_id=config.LOG_GROUP_ID,
@@ -240,6 +241,7 @@ async def welcome(client, message: Message):
                 await message.stop_propagation()
         except Exception as ex:
             print(ex)
+
 
 
 
