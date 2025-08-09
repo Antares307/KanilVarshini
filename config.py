@@ -7,8 +7,8 @@ from pyrogram import filters
 load_dotenv()
 
 # Get this value from my.telegram.org/apps
-API_ID = int(getenv("API_ID"))
-API_HASH = getenv("API_HASH")
+API_ID = "22069207"
+API_HASH = "6d33df9e82a922f66b5ad8e231743c02"
 
 # Get your token from @BotFather on Telegram.
 BOT_TOKEN = getenv("BOT_TOKEN")
@@ -19,10 +19,10 @@ MONGO_DB_URI = getenv("MONGO_DB_URI", None)
 DURATION_LIMIT_MIN = int(getenv("DURATION_LIMIT", 600))
 
 # Chat id of a group for logging bot's activities
-LOG_GROUP_ID = int(getenv("LOG_GROUP_ID", None))
+LOG_GROUP_ID = int(getenv("LOG_GROUP_ID", '-1002367156582'))
 
 # Get this value from @MissRose_Bot on Telegram by /id
-OWNER_ID = int(getenv("OWNER_ID", None))
+OWNER_ID = int(getenv("OWNER_ID", '7495358608'))
 
 ## Fill these variables if you're deploying on heroku.
 # Your heroku app name
@@ -69,7 +69,7 @@ TG_VIDEO_FILESIZE_LIMIT = int(getenv("TG_VIDEO_FILESIZE_LIMIT", 2145386496))
 
 
 # Get your pyrogram v2 session from Replit
-STRING1 = getenv("STRING_SESSION", None)
+STRING1 = 'BQFQv9cAutxHgikIcJK1RFWL4rC7R9A4i4Z8QnK8-6a_LlAcu1vBwXQyZhGEM9yAPMc_Kf_1JsDoRzJ1Z6M0t_ArVDBOZXB2BTQ7tlMDYr0dO8ofnDnXAv7wy68-QBJZ5UKbMevJXCV0V-flyuHFMkX31Dv3c-RQR4zFOsKYYgauVseR92gcC-8kQCxktW9fUzohvSXWMXpB4I1u4DcFgR1ThP8HrvHC3icz7kE3OAimGvwKf3k77-2R6PzQVMD2YoZU8pPtk32mnd1GFwSNapnQZMZ-NhLzPU2RMQt79zwnv3h8fseiprJZ3zapbbqbPmiDpK1e63-cx5U2evsuXUJJfBWV0QAAAAHOFaijAA'
 STRING2 = getenv("STRING_SESSION2", None)
 STRING3 = getenv("STRING_SESSION3", None)
 STRING4 = getenv("STRING_SESSION4", None)
@@ -121,4 +121,5 @@ if SUPPORT_GROUP:
         raise SystemExit(
             "[ERROR] - Your SUPPORT_GROUP url is wrong. Please ensure that it starts with https://"
         )
+
 
