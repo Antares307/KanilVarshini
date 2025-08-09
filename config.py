@@ -11,7 +11,7 @@ API_ID = "22069207"
 API_HASH = "6d33df9e82a922f66b5ad8e231743c02"
 
 # Get your token from @BotFather on Telegram.
-BOT_TOKEN = getenv("7603998043:AAFtiybjw9rG5uyIozJrBjSY1ypecuxswgw")
+BOT_TOKEN = "7603998043:AAFtiybjw9rG5uyIozJrBjSY1ypecuxswgw"
 
 # Get your mongo url from cloud.mongodb.com
 MONGO_DB_URI = 'mongodb+srv://cookies2002boy:cookies2002boy@cluster0.bc2ox.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0'
@@ -121,6 +121,7 @@ if SUPPORT_GROUP:
         raise SystemExit(
             "[ERROR] - Your SUPPORT_GROUP url is wrong. Please ensure that it starts with https://"
         )
+
 
 
 
